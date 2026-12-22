@@ -180,6 +180,20 @@ Don't ask permission. If it makes the app better, I'll merge it.
 
 ---
 
+---
+
+## 🆓 Free alternative to paid tools
+
+Mastery OS is free to use. It replaces several paid study and note-taking subscriptions with one browser file:
+
+| Paid tool | What people pay for | Free alternative in Mastery OS |
+| :--- | :--- | :--- |
+| **Notion Plus** | Subscription for notes, databases and planning templates | Free single-file learning workspace with blueprints and curriculum tracking |
+| **Quizlet Plus** | Subscription for flashcards and study modes | Free Recall Vault with SM-2 spaced-repetition scheduling |
+| **RemNote Pro** | Paid study notes and spaced repetition | Free study planner, notes and recall queue with local storage |
+| **AnkiMobile** | Paid iPhone flashcard app | Free browser-based SM-2 flashcards that run on any device |
+| **Roam Research** | Subscription for networked note-taking | Free zero-setup learning system with curriculum, Feynman AI and flashcards |
+
 ## license
 
 MIT — do whatever you want with it. Learn from it, break it, rebuild it better.
