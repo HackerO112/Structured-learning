@@ -1,20 +1,15 @@
-<div align="center">
+<img src=".github/readme-cover.svg" width="100%" alt="Mastery OS — Build a recall habit." />
 
-<img src="https://img.shields.io/badge/made%20with-GLM%20%2B%20Gemini%20Pro%203.1-7c3aed?style=for-the-badge&labelColor=1e1b4b" alt="made with GLM + Gemini Pro 3.1">
+[**Open Mastery OS ↗**](https://structured-learning.netlify.app/)　·　[Quick start](#guide-1)　·　[Editions](#guide-2)　·　[SM-2 vault](#guide-3)
 
-# Mastery OS — Tri-Core Edition
+# Mastery OS
 
-**One learning system. Three personalities. Zero excuses.**
+Open one HTML file and choose Standard, Hacker or Zen. Try explaining a concept in your own words, then use the SM-2 vault to schedule a review. Feynman AI is optional.
 
-[**Live Demo**](https://structured-learning.netlify.app) · [Report Bug](#) · [Suggest Feature](#)
+> **Try a review**  
+> Write a question from memory, answer it without looking, then grade the answer. Check the next review date in the vault.
 
-<img src="https://img.shields.io/badge/HTML5-single%20file-e34f26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
-<img src="https://img.shields.io/badge/Tailwind_CSS-CDN-06b6d4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind">
-<img src="https://img.shields.io/badge/Vanilla_JS-zero%20deps-f7df1e?style=flat-square&logo=javascript&logoColor=black" alt="JS">
-<img src="https://img.shields.io/badge/GLM-AI%20Powered-8b5cf6?style=flat-square&logoColor=white" alt="GLM">
-<img src="https://img.shields.io/badge/Gemini_Pro_3.1-AI%20Powered-4285f4?style=flat-square&logo=google&logoColor=white" alt="Gemini Pro 3.1">
-
-</div>
+<sub>I built Mastery OS with AI assistance, including GLM and Gemini.</sub>
 
 ---
 
@@ -35,6 +30,8 @@ Plus a **Pomodoro timer** with streak tracking that persists across sessions.
 
 ---
 
+<a name="guide-2"></a>
+
 ## the three editions
 
 This is the part I'm most proud of. Same data, same features — completely different vibe.
@@ -54,6 +51,8 @@ Paper and ink. Serif typography. Minimal borders. No visual noise. Designed for 
 > **Your data is shared across all three.** Switch anytime from Settings. Your flashcards, curriculum, and goals follow you.
 
 ---
+
+<a name="guide-1"></a>
 
 ## quick start
 
@@ -83,6 +82,8 @@ The AI feature uses Google's Gemini 1.5 Flash. It's free-tier friendly.
 > Without an API key, everything else works perfectly. Only the Feynman chat requires it.
 
 ---
+
+<a name="guide-3"></a>
 
 ## how the SM-2 vault works
 
@@ -180,8 +181,6 @@ Don't ask permission. If it makes the app better, I'll merge it.
 
 ---
 
----
-
 ## 🆓 Free alternative to paid tools
 
 Mastery OS is free to use. It replaces several paid study and note-taking subscriptions with one browser file:
@@ -207,4 +206,3 @@ MIT — do whatever you want with it. Learn from it, break it, rebuild it better
 if this helped you study even once, it was worth making.
 
 </div>
-```
