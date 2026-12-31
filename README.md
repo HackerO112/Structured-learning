@@ -1,6 +1,6 @@
 <img src=".github/readme-cover.svg" width="100%" alt="Mastery OS — Build a recall habit." />
 
-[**Open Mastery OS ↗**](https://structured-learning.netlify.app/)　·　[Quick start](#guide-1)　·　[Editions](#guide-2)　·　[SM-2 vault](#guide-3)
+[Visual tour](#tour)　·　[**Open Mastery OS ↗**](https://structured-learning.netlify.app/)　·　[Quick start](#guide-1)　·　[Editions](#guide-2)　·　[SM-2 vault](#guide-3)
 
 # Mastery OS
 
@@ -12,6 +12,24 @@ Open one HTML file and choose Standard, Hacker or Zen. Try explaining a concept 
 <sub>I built Mastery OS with AI assistance, including GLM and Gemini.</sub>
 
 ---
+
+<a name="tour"></a>
+
+## Build a study plan
+
+<a href=".github/walkthrough.jpg"><img src=".github/walkthrough.jpg" width="100%" alt="Mastery OS offers Standard, Hacker and Zen environments." /></a>
+
+<sub>Local browser captures of the single-file app.</sub>
+
+1. Choose a workspace on the opening screen.
+2. In **Blueprint**, describe the skill and the evidence that will demonstrate it.
+3. Use **Curriculum** to break it into smaller tasks and the vault for later review.
+
+### Define your target
+
+<a href=".github/after.jpg"><img src=".github/after.jpg" width="100%" alt="The Standard workspace opens with a focus timer and the target-definition form." /></a>
+
+The Standard workspace opens with a focus timer and the target-definition form.
 
 ## what is this
 
@@ -61,9 +79,9 @@ Paper and ink. Serif typography. Minimal borders. No visual noise. Designed for 
 git clone https://github.com/HackerO112/Structured-learning.git
 
 # 2. Open it. That's it.
-open index.html        # macOS
-xdg-open index.html    # linux
-start index.html       # windows
+open "Self Directed Learning.html"        # macOS
+xdg-open "Self Directed Learning.html"    # linux
+start "" "Self Directed Learning.html"       # windows
 ```
 
 No server needed. `localStorage` handles all persistence.
@@ -106,7 +124,7 @@ Your ease factor adjusts based on performance. Struggle too much and intervals s
 
 ```
 MasteryOS/
-└── index.html          ← the entire app. yes, really.
+└── Self Directed Learning.html
 ```
 
 Single file. ~500 lines of HTML/CSS/JS. No frameworks. No build tools. No node_modules black hole.
